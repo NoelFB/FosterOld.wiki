@@ -73,7 +73,7 @@ The contents of the core Graphics Module, used for drawing things to the screen 
 |[FrameBuffer](../blob/master/Framework/Graphics/Rendering/FrameBuffer.cs)|A 2D Frame Buffer to draw to. It can hold multiple Texture's within it for Color data, Depth buffers, etc|
 |[Shader](../blob/master/Framework/Graphics/Rendering/Shader/Shader.cs)|A Shader used in rendering|
 |[Material](../blob/master/Framework/Graphics/Rendering/Shader/Material.cs)|A Material used in rendering. It references a Shader and can set Uniform values (Parameters)|
-|[VertexFormat](../blob/master/Framework/Graphics/Rendering/Vertex/VertexFormat.cs)|A VertexFormat used when submitting Vertices to a Mesh. An example of this can be seen in the Batch2D class|
+|[VertexFormat](../blob/master/Framework/Graphics/Rendering/Vertex/VertexFormat.cs)|A VertexFormat used when submitting Vertices to a Mesh. An example of this can be seen in the [Batch2D class](../blob/master/Framework/Graphics/Drawing/Batch2D.cs#L18)|
 |[RenderPass](../blob/master/Framework/Graphics/Rendering/RenderPass.cs)|A struct that details a single draw call, and which is passed to Graphics.Render in order to draw things|
 
 ### [2D Drawing](../blob/master/Framework/Graphics/Drawing)
