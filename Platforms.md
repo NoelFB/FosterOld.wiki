@@ -6,7 +6,7 @@ The System Module is used to manage Windows and handle Input. The current implem
 * **SDL2**: *(incomplete)*
 
 ## Graphics Modules
-The Graphics Module is used for rendering things to the screen and handling graphical resources (ex. Textures, Meshes, Shaders, etc). The current implementations are:
+The Graphics Module is used for rendering things to the screen and handling graphical resources (such as Textures, Meshes, Shaders, etc). The current implementations are:
 * **OpenGL**: Uses modern OpenGL for rendering
 * **Vulkan**: *(incomplete)*
 
