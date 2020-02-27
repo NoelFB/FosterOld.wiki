@@ -2,13 +2,13 @@ Platform Modules implement core Foster Modules (currently [System](../blob/maste
 
 ## System Modules
 The System Module is used to manage Windows and handle Input. The current implementations are:
-* **GLFW**: Uses GLFW 3.0 for Windowing and Input devices
-* **SDL2**: *(incomplete)*
+* **[GLFW](../blob/master/Platforms/GLFW)**: Uses GLFW 3.0 for Windowing and Input devices
+* **[SDL2](../blob/master/Platforms/SDL2)**: *(incomplete)*
 
 ## Graphics Modules
 The Graphics Module is used for rendering things to the screen and handling graphical resources (such as Textures, Meshes, Shaders, etc). The current implementations are:
-* **OpenGL**: Uses modern OpenGL for rendering
-* **Vulkan**: *(incomplete)*
+* **[OpenGL](../blob/master/Platforms/OpenGL)**: Uses modern OpenGL for rendering
+* **[Vulkan](../blob/master/Platforms/Vulkan)**: *(incomplete)*
 
 Currently Shaders must be written independently for each implementation. At some point I would like to streamline this, but it's a really tricky problem.
 
