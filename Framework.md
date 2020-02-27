@@ -19,13 +19,21 @@
 ## [App](../blob/master/Framework/App.cs)
 The App class is the central component of the Framework. It handles all the Modules as well as Startup, Shutdown, and Update events.
 
-The only parts you generally need to worry about are adding more Modules and starting the Application:
+The only parts you generally need to worry about are adding and getting Modules, and starting the Application:
 ```cs
 // Registers a new Module of the given ModuleType
 App.Modules.Register<ModuleType>();
 
 // Starts running the Application
 App.Start("Title", 1280, 720);
+```
+
+To get Modules that have been registered, simply call `App.Modules.Get<ModuleType>`, or use one of the existing getters for core modules:
+```cs
+var system = App.System; // shortcut for App.Modules.Get<System>();
+var graphics = App.Graphics; // shortcut for App.Modules.Get<Graphics>();
+var input = App.Input; // shortcut for App.Modules.Get<System>().Input;
+var audio = App.Audio; // shortcut for App.Modules.Get<Audio>();
 ```
 
 ## [Modules](../blob/master/Framework/Module.cs)
