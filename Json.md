@@ -30,7 +30,7 @@ foreach (var (key, value) in json["objects"].Object)
     Console.WriteLine($"{key}: {value}");
 ```
 
-### Writing Json
+## Writing Json
 There are two ways to write Json:
 
 #### 1. Create a JsonObject and write that to a file
