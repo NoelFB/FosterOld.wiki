@@ -6,7 +6,7 @@
 **API**
 * [[Framework|Framework]]
 * [[JSON|Json]]
-* [[Platforms|Platforms]]
+* [[Platform Modules|Platforms]]
 
 **Examples**
 * [[Empty Application|Empty Application]]
