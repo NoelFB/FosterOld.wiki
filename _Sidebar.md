@@ -2,11 +2,11 @@
 * [[Getting Started|Getting Started]]
 * [[Contributing|Contributing]]
 * [[FAQ|FAQ]]
+* [[Platform Modules|Platforms]]
 
 **API**
 * [[Framework|Framework]]
 * [[JSON|Json]]
-* [[Platform Modules|Platforms]]
 
 **Examples**
 * [[Empty Application|Empty Application]]
