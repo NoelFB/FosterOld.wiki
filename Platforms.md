@@ -1,4 +1,4 @@
-Platforms implement core Foster Modules (System, Graphics, and Audio). The Foster Framework is abstracted so that it doesn't care how the Modules are implemented. In this way, it should make it easier to swap out different Platforms without changing any Framework or User code (ex. using SDL2 instead of GLFW, or OpenGL instead of DirectX)
+Platform Modules implement core Foster Modules (currently System, Graphics, and Audio). The Foster Framework is abstracted so that it doesn't care how the Modules are implemented. This makes it easier to swap out different Platforms without changing any Framework or User code (ex. using SDL2 instead of GLFW, or OpenGL instead of DirectX)
 
 ## System Modules
 The System Module is used to manage Windows and handle Input. The current implementations are:
