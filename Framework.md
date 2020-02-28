@@ -66,6 +66,8 @@ window.OnRender += MyRenderMethod;
 window.Fullscreen = true;
 ```
 
+Note that unlike FrameBuffers, Windows can only be drawn to during their OnRender callback.
+
 ## [Monitor](../blob/master/Framework/System/Monitor.cs)
 Monitors represent Desktop Monitors. They cannot be created or added, but can be accessed through `System.Monitors`
 
