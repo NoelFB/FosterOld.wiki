@@ -16,7 +16,7 @@
 * [Audio](#Audio)
 * [Utilities](#Utilities)
 
-## [App](../blob/master/Framework/App.cs)
+# [App](../blob/master/Framework/App.cs)
 The App class is the central component of the Framework. It handles all the Modules as well as Startup, Shutdown, and Update events.
 
 The only parts you generally need to worry about are adding and getting Modules, and starting the Application:
@@ -36,7 +36,7 @@ var input = App.Input; // shortcut for App.Modules.Get<System>().Input;
 var audio = App.Audio; // shortcut for App.Modules.Get<Audio>();
 ```
 
-## [Modules](../blob/master/Framework/Module.cs)
+# [Modules](../blob/master/Framework/Module.cs)
 Modules plug into the App and have event callbacks. You can inherit from Module.cs to implement your own, which can then be registered to the App through `App.Modules.Register`.
 
 There are a set of special Modules call [AppModule](../blob/master/Framework/AppModule.cs) which receive a few extra events (`ApplicationStarted` and `FirstWindowCreated`).
@@ -52,10 +52,10 @@ public class MyModule : Module
 }
 ```
 
-## [System](../blob/master/Framework/System/System.cs)
+# [System](../blob/master/Framework/System/System.cs)
 The System Module handles all Windowing and Input. The default System implementation can be accessed through `App.System`.
 
-### [Window](../blob/master/Framework/System/Window.cs)
+## [Window](../blob/master/Framework/System/Window.cs)
 You can instantiate a new Window at any time from the Main thread, if `System.SupportsMultipleWindows` is true.
 
 By default there is always one Window created at Startup, and it can be accessed through `App.Window`. Further Windows can be accessed through `System.Windows`, once they're created.
@@ -66,12 +66,12 @@ window.OnRender += MyRenderMethod;
 window.Fullscreen = true;
 ```
 
-### [Monitor](../blob/master/Framework/System/Monitor.cs)
+## [Monitor](../blob/master/Framework/System/Monitor.cs)
 Monitors represent Desktop Monitors. They cannot be created or added, but can be accessed through `System.Monitors`
 
-## [Graphics](../blob/master/Framework/Graphics)
+# [Graphics](../blob/master/Framework/Graphics)
 
-### [Rendering](../blob/master/Framework/Graphics/Rendering)
+## [Rendering](../blob/master/Framework/Graphics/Rendering)
 The contents of the core Graphics Module, used for drawing things to the screen using the GPU. Not all of the classes are listed here, but the important ones for rendering are.
 | Class | Details |
 |---|---|
@@ -84,7 +84,7 @@ The contents of the core Graphics Module, used for drawing things to the screen 
 |[VertexFormat](../blob/master/Framework/Graphics/Rendering/Vertex/VertexFormat.cs)|A VertexFormat used when submitting Vertices to a Mesh. An example of this can be seen in the [Batch2D class](../blob/master/Framework/Graphics/Drawing/Batch2D.cs#L18)|
 |[RenderPass](../blob/master/Framework/Graphics/Rendering/RenderPass.cs)|A struct that details a single draw call, and which is passed to Graphics.Render in order to draw things|
 
-### [2D Drawing](../blob/master/Framework/Graphics/Drawing)
+## [2D Drawing](../blob/master/Framework/Graphics/Drawing)
 The API implements several classes to handle 2D Drawing:
 | Class | Details |
 |---|---|
@@ -93,14 +93,14 @@ The API implements several classes to handle 2D Drawing:
 |[Atlas](../blob/master/Framework/Graphics/Drawing/Atlas.cs)|A simple Atlas implementation that uses Subtextures|
 |[Subtexture](../blob/master/Framework/Graphics/Drawing/Subtexture.cs)|An object which points to a specific rectangle within a Texture|
 
-### [Fonts](../blob/master/Framework/Graphics/Fonts)
+## [Fonts](../blob/master/Framework/Graphics/Fonts)
 There are 2 Font classes, which use STB_TrueType to load Fonts from File or Stream:
 | Class | Details |
 |---|---|
 |[Font](../blob/master/Framework/Graphics/Fonts/Font.cs)|Loads Font Files and parses their data|
 |[FontSize](../blob/master/Framework/Graphics/Fonts/FontSize.cs)|Takes a given Font and is able to render each Character at a given size|
 
-### [Images](../blob/master/Framework/Graphics/Images)
+## [Images](../blob/master/Framework/Graphics/Images)
 General utility functions for loading and parsing Images and image-related data:
 | Class | Details |
 |---|---|
@@ -110,25 +110,25 @@ General utility functions for loading and parsing Images and image-related data:
 |[PNG](../blob/master/Framework/Graphics/Images/PNG.cs)|A PNG Parser|
 |[Packer](../blob/master/Framework/Graphics/Images/Packer.cs)|A Texture Packer. This can be provided source images and it will pack them into single Textures|
 
-### [Models](../blob/master/Framework/Graphics/Models)
+## [Models](../blob/master/Framework/Graphics/Models)
 General utility functions for loading and parsing 3D Models
 | Class | Details |
 |---|---|
 |[WavefrontObj](../blob/master/Framework/Graphics/Models/WavefrontObj.cs)|Parses Wavefront .obj files|
 
-## [Input](../blob/master/Framework/Input)
+# [Input](../blob/master/Framework/Input)
 Implemented but not documented here yet.
 
-### Input State
+## Input State
 Implemented but not documented here yet.
 
-### Virtual Input
+## Virtual Input
 Implemented but not documented here yet.
 
-## Audio
+# Audio
 Not yet implemented
 
-## [Utilities](../blob/master/Framework/Utils)
+# [Utilities](../blob/master/Framework/Utils)
 | Class | Details |
 |---|---|
 |[Calc](../blob/master/Framework/Utils/Calc.cs)|Used for various Math and helper methods|
