@@ -35,12 +35,13 @@ public class CustomModule : Module
     protected override void Startup()
     {
         // Add a Callback to the Primary Window's Render loop
-        // By Default a single Window is created at startup, and it can be accessed through App.Window
+        // By Default a single Window is created at startup
         // Alternatively App.System.Windows has a list of all open windows
         App.Window.OnRender += Render;
     }
 
-    // This is called when the Application is shutting down, or when the Module is removed
+    // This is called when the Application is shutting down
+    // (or when the Module is removed)
     protected override void Shutdown()
     {
         // Remove our Callback
@@ -59,7 +60,9 @@ public class CustomModule : Module
         App.Graphics.Clear(window, Color.Black);
 
         // clear the Batcher's data from the previous frame
-        // (otherwise as we call batching functions it will keep adding new ones every frame)
+        // (if you don't clear it, further calls will be added
+        //  to the batcher, which will eventually create huge
+        //  amounts of data)
         Batcher.Clear();
 
         // draw a rectangle
