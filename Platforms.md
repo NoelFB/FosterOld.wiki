@@ -3,7 +3,7 @@ Platform Modules implement core Foster Modules (currently [System](../blob/maste
 ## System Modules
 The System Module is used to manage Windows and handle Input. The current implementations are:
 * **[GLFW](../blob/master/Platforms/GLFW)**: Uses GLFW 3.0 for Windowing and Input devices
-* **[SDL2](../blob/master/Platforms/SDL2)**: *(incomplete)*
+* **[SDL2](../blob/master/Platforms/SDL2)**: Uses SDL2 for Windowing and Input devices
 
 ## Graphics Modules
 The Graphics Module is used for rendering things to the screen and handling graphical resources (such as Textures, Meshes, Shaders, etc). The current implementations are:
