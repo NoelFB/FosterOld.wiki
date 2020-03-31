@@ -1,9 +1,9 @@
 This library provides a simple Json reader and writer. I wasn't really happy with a lot of the existing solutions and wanted something very simple and small, that could optionally read and write non-strict Json in the form of [Hjson](https://hjson.github.io/).
 
 ## Reading Json
-You can quickly parse Json into a JsonObject by passing it a file:
+You can quickly parse Json by using the `JsonValue.FromFile` method:
 ```cs
-var json = new JsonObject("data.json");
+var json = new JsonValue.FromFile("data.json");
 ```
 
 Alternatively, you can create a Json reader and parse it that way:
@@ -13,7 +13,7 @@ var reader = new JsonTextReader(stream);
 var json = reader.ReadObject();
 ```
 
-You can then use the JsonObject to retrieve data
+You can then use the JsonValue to retrieve data
 ```cs
 // Get a string value:
 var name = json["name"].String;
@@ -22,11 +22,11 @@ var name = json["name"].String;
 var number = json["age"].Int;
 
 // Iterate over an array
-foreach (var value in json["list"].Array)
+foreach (var value in json["list"].Values)
     Console.WriteLine(value.String);
 
 // Iterate over an object
-foreach (var (key, value) in json["objects"].Object)
+foreach (var (key, value) in json["objects"].Pairs)
     Console.WriteLine($"{key}: {value}");
 ```
 
@@ -61,3 +61,4 @@ writer.Value("Somebody");
 writer.Value("Another Person");
 writer.ArrayEnd();
 writer.ObjectEnd();
+```
