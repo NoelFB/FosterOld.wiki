@@ -3,7 +3,7 @@ This library provides a simple Json reader and writer. I wasn't really happy wit
 ## Reading Json
 You can quickly parse Json by using the `JsonValue.FromFile` method:
 ```cs
-var json = new JsonValue.FromFile("data.json");
+var json = JsonValue.FromFile("data.json");
 ```
 
 Alternatively, you can create a Json reader and parse it that way:
