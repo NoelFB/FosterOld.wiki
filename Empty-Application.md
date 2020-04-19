@@ -51,7 +51,7 @@ public class CustomModule : Module
     // This is called every frame of the Application
     protected override void Update()
     {
-        Offset += 32 * Time.DeltaTime;
+        Offset += 32 * Time.Delta;
     }
 
     private void Render(Window window)
